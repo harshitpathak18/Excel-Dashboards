@@ -4,7 +4,7 @@ Excel analytics projects that turn messy data into clear decisions, using Power 
 
 ## 🗂️ Projects
 
-### [Super-Store Sales Performance →](superstore-sales/)
+### [Super-Store Sales Performance →](SuperStore-Sales/)
 
 Sales, profit, discounts and returns for a sample retail dataset (2013 to 2016).
 
