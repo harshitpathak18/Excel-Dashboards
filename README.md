@@ -1,2 +1,5 @@
-# Excel-Dashboards
-Excel analytics projects that turn messy data into clear decisions, using Power Query, PivotTables and interactive dashboards.
+# Excel Dashboards
+
+| Project | What it covers |
+| --- | --- |
+| [Super-Store Sales Performance](superstore-sales/) | Power Query, PivotTables, interactive dashboard |
