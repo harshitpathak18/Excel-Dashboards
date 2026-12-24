@@ -6,7 +6,7 @@
 ![Power Query](https://img.shields.io/badge/Power_Query-ETL-6a32c9?style=for-the-badge)
 ![Data Model](https://img.shields.io/badge/Data_Model-PivotTables-9b72e6?style=for-the-badge)
 
-[Dashboard](#-dashboard) · [Workflow](#workflow) · [Findings](#key-findings) · [Recommendations](#recommendations) · [How to use](#how-to-use)
+[Dashboard](#-dashboard) · [Workflow](#workflow) · [Findings](#key-findings) · [Recommendations](#recommendations)
 
 ---
 
@@ -90,18 +90,6 @@ Microsoft Excel: Power Query, Data Model, PivotTables, PivotCharts, slicers, map
 │   └── dashboard.png
 └── README.md
 ```
-
-## How to use
-
-1. Download the files and open the workbook in Excel 365 for Windows.
-2. Use the slicers on the `Dashboard` sheet to filter.
-3. To refresh the data, go to **Data > Get Data > Data Source Settings** and point it to your copy of `Dataset.xlsx`, then click **Refresh All**.
-
-## Limitations
-
-- The data is a sample, so findings do not describe a real business.
-- Orders are loaded from a table inside the workbook. Returns and People are read from `Dataset.xlsx`.
-- There is no promised or actual delivery date, so lateness cannot be verified.
 
 ## Author
 
