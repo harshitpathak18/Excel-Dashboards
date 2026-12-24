@@ -1,5 +1,3 @@
-<div align="center">
-
 # 📊 Super-Store Sales Performance
 
 **From raw orders to an interactive Excel dashboard**
@@ -10,23 +8,15 @@
 
 [Dashboard](#-dashboard) · [Workflow](#workflow) · [Findings](#key-findings) · [Recommendations](#recommendations) · [How to use](#how-to-use)
 
-</div>
-
 ---
 
 ## 🖥️ Dashboard
 
-<p align="center">
-  <img src="images/dashboard.png" alt="Super-Store sales dashboard" width="100%">
-</p>
-
-<div align="center">
+<img src="images/dashboard.png" alt="Super-Store sales dashboard" width="100%">
 
 | 💰 Sales | 📈 Profit | 🎯 Margin | 🛒 Orders | 🏷️ AOV | ↩️ Returns |
-| :---: | :---: | :---: | :---: | :---: | :---: |
+| --- | --- | --- | --- | --- | --- |
 | **$2.30M** | **$286K** | **12.5%** | **5,009** | **$459** | **5.9%** |
-
-</div>
 
 ## Problem
 
