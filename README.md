@@ -21,7 +21,7 @@ Sales, profit, discounts and returns for a sample retail dataset (2013 to 2016).
 Transaction value, success rate and suspected fraud across 502,887 UPI transactions (May 2026).
 
 <a href="UPI-Transaction-Dashboard/">
-<img src="UPI-Dashboard/images/dashboard.png" alt="UPI transaction dashboard" width="100%">
+<img src="UPI-Transaction-Dashboard/images/dashboard.png" alt="UPI transaction dashboard" width="100%">
 </a>
 
 `PivotTables` · `PivotCharts` · `Slicers` · `Map Chart`
