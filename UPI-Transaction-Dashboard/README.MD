@@ -78,8 +78,9 @@ Microsoft Excel: PivotTables, PivotCharts, slicers and map chart.
 
 ## Files
 
+📥 [Download the Excel dashboard](https://github.com/harshitpathak18/Excel-Dashboards/releases/download/V1.0/UPI_Transaction_Dashboard.xlsx)
+
 ```
-├── UPI_Transaction_Dashboard.xlsx
 ├── images/
 │   └── dashboard.png
 └── README.md
