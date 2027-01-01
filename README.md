@@ -4,6 +4,26 @@ Excel analytics projects that turn messy data into clear decisions, using Power 
 
 ## 🗂️ Projects
 
+### [VoltEdge 360: Sales & Profitability Analytics →](VoltEdge-360/)
+
+Sales, profit, team performance and returns for a fictional Indian electronics distributor (Jan 2024 to Nov 2026).
+
+<a href="VoltEdge-360/">
+<img src="VoltEdge-360/images/01-executive-overview.png" alt="VoltEdge 360 Executive Sales Overview" width="100%">
+</a>
+
+<table>
+<tr>
+<td width="33%"><a href="VoltEdge-360/"><img src="VoltEdge-360/images/02-revenue-profitability.png" alt="VoltEdge 360 Revenue and Profitability" width="100%"></a></td>
+<td width="33%"><a href="VoltEdge-360/"><img src="VoltEdge-360/images/03-sales-team.png" alt="VoltEdge 360 Sales Team Performance" width="100%"></a></td>
+<td width="33%"><a href="VoltEdge-360/"><img src="VoltEdge-360/images/04-products-returns.png" alt="VoltEdge 360 Products and Returns" width="100%"></a></td>
+</tr>
+</table>
+
+`Power Query` · `Data Model` · `DAX` · `PivotCharts` · `Slicers`
+
+---
+
 ### [Super-Store Sales Performance →](SuperStore-Sales/)
 
 Sales, profit, discounts and returns for a sample retail dataset (2013 to 2016).
