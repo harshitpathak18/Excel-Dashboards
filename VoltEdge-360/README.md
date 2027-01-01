@@ -29,7 +29,7 @@ An electronics distributor keeps its sales in monthly sheets, with targets, retu
 
 ### 1. Executive Sales Overview
 
-<img src="images/01-executive-overview.png" alt="Executive Sales Overview dashboard" width="100%">
+<img src="images/01-executive-overview-.png" alt="Executive Sales Overview dashboard" width="100%">
 
 Net sales, orders, profit and margin, with sales against target, sales by region, top products and top sales representatives.
 
